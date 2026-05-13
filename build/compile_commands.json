@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/duck/Documents/CS/projects/myShell/build",
+  "command": "/opt/homebrew/opt/llvm/bin/clang    -arch arm64 -o CMakeFiles/myShell.dir/src/main.c.o -c /Users/duck/Documents/CS/projects/myShell/src/main.c",
+  "file": "/Users/duck/Documents/CS/projects/myShell/src/main.c",
+  "output": "CMakeFiles/myShell.dir/src/main.c.o"
+}
+]
